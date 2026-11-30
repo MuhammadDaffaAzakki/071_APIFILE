@@ -3,15 +3,15 @@ module.exports = (sequelize, DataTypes) => {
         id: {
             type: DataTypes.INTEGER,
             autoIncrement: true,
-            autoIncrement: true
+            primaryKey: true
         },
         email: {
-            typre: DataTypes.STRING,
+            type: DataTypes.STRING,
             allowNull: false,
             unique: true
         },
         password: {
-            typre: DataTypes.STRING,
+            type: DataTypes.STRING,
             allowNull: false
         }
     });

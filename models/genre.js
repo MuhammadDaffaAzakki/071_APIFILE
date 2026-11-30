@@ -3,7 +3,7 @@ module.exports = (sequelize, DataTypes) => {
         id: {
             type: DataTypes.INTEGER,
             autoIncrement: true,
-            autoIncrement: true
+            primaryKey: true
         },
         nama: {
             type: DataTypes.STRING,

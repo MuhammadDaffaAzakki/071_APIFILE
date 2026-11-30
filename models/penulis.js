@@ -10,12 +10,12 @@ module.exports = (sequelize, DataTypes) => {
             allowNull: false
         },
         email: {
-            typre: DataTypes.STRING,
+            type: DataTypes.STRING,
             allowNull: false,
             unique: true
         },
         password: {
-            typre: DataTypes.STRING,
+            type: DataTypes.STRING,
             allowNull: false
         }
     }, {
